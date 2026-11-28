@@ -1,0 +1,4 @@
+Paradigma,Modelo,Acurácia,Precisão,Recall,F1-Score,Métrica Extra
+Supervisionado (Obrigatório),PCA + SVM (GridSearchCV),0.7438,0.758,0.7438,0.7382,-
+Deep Learning (2º Paradigma),CNN 2D,0.7417,0.7462,0.7417,0.7432,-
+Não Supervisionado (Bônus),PCA + K-Means,-,-,-,-,Silhouette: 0.1844 | ARI: 0.2804
